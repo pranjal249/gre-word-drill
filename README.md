@@ -2,7 +2,7 @@
 
 A single-page quiz app for practising GRE vocabulary. Pick word groups, choose how many questions to ask, set a timer, and get a full breakdown of what to review.
 
-**Live app:** https://YOUR-USERNAME.github.io/gre-word-drill/
+**Live app:** https://pranjal249.github.io/gre-word-drill/
 
 ## Features
 
@@ -20,7 +20,7 @@ A single-page quiz app for practising GRE vocabulary. Pick word groups, choose h
 ## How to use
 
 1. Open the live link in any modern browser, on a phone or a computer.
-2. Select the groups you want to practise.
+2. Select the groups you want to practice.
 3. Set the number of questions and the time limit, then press **Start test**.
 4. Answer the questions and press **Submit test** (keyboard: keys 1 to 4 or A to D pick an answer, left and right arrows move between questions).
 5. Read the group analysis and review the words you missed.
